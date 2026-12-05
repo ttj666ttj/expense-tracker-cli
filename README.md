@@ -12,8 +12,8 @@ This repository is the Assignment 1 submission for **Software Development Tools*
 | | |
 | --- | --- |
 | Domain assigned | Expense tracker with categories and monthly totals |
-| Repository | `<REPOSITORY_URL>` |
-| Release tag | [`v1.0.0`](<REPOSITORY_URL>/releases/tag/v1.0.0) |
+| Repository | `https://github.com/ttj666ttj/expense-tracker-cli` |
+| Release tag | [`v1.0.0`](https://github.com/ttj666ttj/expense-tracker-cli/releases/tag/v1.0.0) |
 | Report | `docs/report.pdf` (source `docs/report.md`) |
 | Branching model | `docs/branching-model.md` |
 | Project record | `PROJECT_RECORD.md` |
@@ -38,7 +38,7 @@ Requirements: JDK 21 (the toolchain is pinned, so a JDK 21 must be available) an
 nothing else — Gradle itself is provided by the wrapper.
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/ttj666ttj/expense-tracker-cli
 cd expense-tracker-cli
 ./gradlew build          # compile, test, analyse, verify coverage
 ./gradlew installDist    # produces build/install/expenses/bin/expenses
@@ -176,6 +176,7 @@ points rather than a single upload.
 | `feature/tests-and-analysis` | #4 | JUnit 5 suite, JaCoCo report and gate, ktlint |
 | `feature/docs-and-release` | #5 | README, project record, report |
 | `fix/clean-clone-newline` | #6 | A missing final newline in the build script, found by cloning the tag and running `check` |
+| `docs/repository-url` | #7 | The placeholder repository URL replaced with the published one before the tag was pushed |
 
 `docs/branching-model.md` states the rules; `PROJECT_RECORD.md` records the
 decisions week by week, including the ones that were later reversed.
