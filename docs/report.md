@@ -5,10 +5,12 @@ NUIST–SETU Joint Programme, 2026–2027
 
 | | |
 | --- | --- |
-| Student | Tao Tangjia |
+| Student | Tao Tangjia (陶唐佳) |
+| Student number | 202583930018 |
+| Module | Software Development Tools (NUIST–SETU Joint Programme) |
 | Domain assigned | Expense tracker with categories and monthly totals |
-| Repository | https://github.com/taotangjia/expense-tracker-cli |
-| Release assessed | tag `v1.0.0` — https://github.com/taotangjia/expense-tracker-cli/releases/tag/v1.0.0 |
+| Repository | https://github.com/ttj666ttj/expense-tracker-cli |
+| Release assessed | tag `v1.0.0` — https://github.com/ttj666ttj/expense-tracker-cli/releases/tag/v1.0.0 |
 | Report source | `docs/report.md` (this document), exported to PDF |
 | Branching model | `docs/branching-model.md` |
 | Project record | `PROJECT_RECORD.md` |
@@ -196,7 +198,7 @@ anywhere in the project; `.editorconfig` sets the official code style and a
 
 ## 5. Process and version control
 
-The repository applies GitHub Flow with six short-lived branches, each merged
+The repository applies GitHub Flow with seven short-lived branches, each merged
 through a pull request with a `--no-ff` merge so the branch stays visible as a
 unit:
 
@@ -208,6 +210,7 @@ unit:
 | `feature/tests-and-analysis` | #4 | The test suite, the coverage report and gate, ktlint |
 | `feature/docs-and-release` | #5 | README, report, project record, release tag |
 | `fix/clean-clone-newline` | #6 | A missing final newline in the build script, found by cloning the tag |
+| `docs/repository-url` | #7 | The placeholder repository URL replaced with the published one |
 
 The commit history is meant to be read: commits are single-purpose and their
 bodies explain the reason, not the mechanics. `PROJECT_RECORD.md` was written
