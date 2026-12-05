@@ -175,6 +175,7 @@ points rather than a single upload.
 | `feature/command-line` | #3 | command model, parser, formatter, application, entry point |
 | `feature/tests-and-analysis` | #4 | JUnit 5 suite, JaCoCo report and gate, ktlint |
 | `feature/docs-and-release` | #5 | README, project record, report |
+| `fix/clean-clone-newline` | #6 | A missing final newline in the build script, found by cloning the tag and running `check` |
 
 `docs/branching-model.md` states the rules; `PROJECT_RECORD.md` records the
 decisions week by week, including the ones that were later reversed.

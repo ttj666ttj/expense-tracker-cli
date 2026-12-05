@@ -178,6 +178,13 @@ Three defects were found by tests rather than by running the program:
   never cleaned on delete. The test that deletes an expense and searches for its
   word is now the regression guard.
 
+A fourth defect was found by the toolchain rather than by a test. Cloning the tag
+into a temporary directory and running `check` there failed on a missing final
+newline in `build.gradle.kts` — the file had been edited after the last
+`ktlintFormat`, so the working copy was dirty in a way the local build did not
+show. The fix is pull request #6, and the lesson is that `./gradlew check` on the
+machine that made the change is not the same evidence as `check` on a clone.
+
 ### 4.4 Suppression
 
 `Main.kt` is excluded from the coverage counters in `build.gradle.kts`. It holds
@@ -189,7 +196,7 @@ anywhere in the project; `.editorconfig` sets the official code style and a
 
 ## 5. Process and version control
 
-The repository applies GitHub Flow with five short-lived branches, each merged
+The repository applies GitHub Flow with six short-lived branches, each merged
 through a pull request with a `--no-ff` merge so the branch stays visible as a
 unit:
 
@@ -200,6 +207,7 @@ unit:
 | `feature/command-line` | #3 | Command model, parser, formatter, application, entry point |
 | `feature/tests-and-analysis` | #4 | The test suite, the coverage report and gate, ktlint |
 | `feature/docs-and-release` | #5 | README, report, project record, release tag |
+| `fix/clean-clone-newline` | #6 | A missing final newline in the build script, found by cloning the tag |
 
 The commit history is meant to be read: commits are single-purpose and their
 bodies explain the reason, not the mechanics. `PROJECT_RECORD.md` was written
