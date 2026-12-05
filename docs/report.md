@@ -239,6 +239,14 @@ The submitted tag, the submitted repository and this report all refer to the sam
 commit; the pipeline result quoted above is the result on that commit, not on a
 later state of `main`.
 
+**Items submitted for this assignment**
+
+| Submitted item | Value |
+| --- | --- |
+| PDF report | `CA1_TaoTangjia_202583930018.pdf` (this document) |
+| GitHub repository | https://github.com/ttj666ttj/expense-tracker-cli |
+| Final tag (Release) | `v1.0.0` — https://github.com/ttj666ttj/expense-tracker-cli/releases/tag/v1.0.0 |
+
 ## 7. Reflection: what the toolchain changed
 
 **The tests changed the design, not just the confidence.** Because the parser is
